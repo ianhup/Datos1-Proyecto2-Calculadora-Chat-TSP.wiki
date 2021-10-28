@@ -1,0 +1,1 @@
+El server se encarga de llamar a las funciones de la calculadora y crear una nueva instancia del cliente para que este sea capaz de utilizar el texto que envía el cliente para utilizarlo en la calculadora.
